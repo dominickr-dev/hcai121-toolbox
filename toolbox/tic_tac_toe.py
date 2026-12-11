@@ -21,7 +21,7 @@ class Board:
         for row in self.board:
             if row[0] == row[1] == row[2] != "":
                 return row[0]
-        for i in range(2):
+        for i in range(3):
             if self.board[0][i] == self.board[1][i] == self.board[2][i] != "":
                 return self.board[0][i]
         if self.board[0][0] == self.board[1][1] == self.board[2][2] != "":
